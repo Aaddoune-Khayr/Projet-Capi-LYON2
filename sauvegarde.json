@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "joueurs": [
+    "a",
+    "z",
+    "e"
+  ],
+  "regle": "strict",
+  "backlog": {
+    "projet": "Bibliothèque en ligne",
+    "fonctionnalites": [
+      {
+        "id": "F1",
+        "titre": "Rechercher un livre par titre"
+      },
+      {
+        "id": "F2",
+        "titre": "Emprunter un livre disponible"
+      },
+      {
+        "id": "F3",
+        "titre": "Recevoir un rappel avant la date de retour"
+      }
+    ]
+  },
+  "fonctionnalites_estimees": [],
+  "index_fonctionnalite_courante": 0,
+  "tour_courant": 2,
+  "fonctionnalite_en_cours": {
+    "id": "F1",
+    "titre": "Rechercher un livre par titre"
+  }
+}
