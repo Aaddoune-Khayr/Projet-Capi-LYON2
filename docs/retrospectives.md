@@ -31,7 +31,9 @@ Chacun écrit **seul 1 idée par colonne**, puis mise en commun.
 
 | US | Estimation (points) | Temps réel passé | Commentaire |
 |---|---|---|---|
-| | | | |
+|2|3|1|l'IA à simplement grandement accéleré le temps qui devais etre pris pour coder |
+|3|3|1|l'IA à simplement grandement accéleré le temps qui devais etre pris pour coder|
+|4|3|1|l'IA à simplement grandement accéleré le temps qui devais etre pris pour coder|
 
 Conclusion sur l'estimation en difficulté (2 lignes) :
 
@@ -41,6 +43,6 @@ Parmi la programmation par paires, les tests écrits avant le code, l'intégrati
 
 ### 3. L'IA
 
-- Tâches où elle a fait gagner du temps, et tâches où elle en a fait perdre (d'après `AI_LOG.md`) :
-- Nombre de propositions rejetées ou corrigées :
-- Ce que nous ferions différemment :
+- Tâches où elle a fait gagner du temps, et tâches où elle en a fait perdre (d'après `AI_LOG.md`) : Elle a fais gagner énormement de temps dans le codage, et la correction de l'ortograpghe 
+- Nombre de propositions rejetées ou corrigées : 0
+- Ce que nous ferions différemment : moins d'ia si on veux + apprendre
